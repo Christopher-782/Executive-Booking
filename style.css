@@ -1,0 +1,373 @@
+:root {
+  --font-family: "Poppins", sans-serif;
+  --primary: #1e90ff;
+  --secondary: #5bc0eb;
+  --accent: #ff6b6b;
+  --bg: #f4f9ff;
+  --text: #0a2342;
+}
+* body {
+  padding-left: 16px;
+  padding-right: 16px;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: "Poppins", sans-serif;
+}
+.header-wrapper {
+  font-family: var(--font-family);
+  height: 80px;
+  display: flex;
+  justify-content: space-around;
+  background: #f4f9ff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.37);
+  border-radius: 10px;
+}
+
+.header-wrapper img {
+  height: 80px;
+  width: 80px;
+}
+.nav-menu ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+
+  padding-top: 20px;
+}
+.nav-menu ul a {
+  position: relative;
+  text-decoration: none;
+  font-size: 1rem;
+  color: var(--text);
+  transition: color 0.3s ease;
+}
+
+.nav-menu ul a:hover {
+  color: var(--secondary);
+  transform: translateY(-3px);
+}
+
+.hero {
+  height: 90vh;
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  padding: 20px;
+  border-radius: 12px;
+  color: #007bff;
+
+  /* Frosted glass + background image */
+  background: linear-gradient(rgba(0, 0, 128, 0.4), rgba(0, 123, 255, 0.4)),
+    url("/image/hero2.jpg"); /* 🔹 Replace with your image path */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  /* Glass effect */
+  backdrop-filter: blur(8px);
+
+  /* Smooth fade-in effect */
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Headline */
+.hero h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #0a2342;
+}
+
+/* Subtext */
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  max-width: 600px;
+  color: #0a2342;
+  line-height: 1.6;
+}
+
+/* Booking form styling */
+.booking-form {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.booking-form input {
+  padding: 12px 16px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  font-size: 1rem;
+  width: 200px;
+}
+
+.booking-form button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  background-color: #007bff;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.booking-form button:hover {
+  background-color: #0056b3;
+  transform: translateY(-3px);
+}
+
+/* Simple fade animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .booking-form input {
+    width: 100%;
+  }
+
+  .booking-form button {
+    width: 100%;
+  }
+}
+
+/* === GENERAL STYLING === */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #f9fafc;
+  color: #333;
+}
+
+/* === SERVICES SECTION === */
+.services {
+  padding: 80px 8%;
+  background-color: #f4f9ff;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+.section-title {
+  font-size: 2.3rem;
+  color: #007bff;
+  margin-bottom: 50px;
+  position: relative;
+}
+
+.section-title::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 3px;
+  background: #007bff;
+  margin: 10px auto 0;
+  border-radius: 3px;
+}
+
+/* === SERVICE CONTAINER === */
+.service-container {
+  display: flex;
+  flex-wrap: none;
+  justify-content: center; /* Centers the last card if uneven */
+  gap: 30px;
+}
+
+/* === SERVICE CARD === */
+.service-card {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  transition: all 0.3s ease;
+  width: 300px; /* Fixed width for uniformity */
+  height: 420px; /* Shorter height */
+  display: flex;
+  flex-direction: column;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 123, 255, 0.2);
+}
+
+/* === IMAGE === */
+.service-card img {
+  width: 100%;
+  height: 180px; /* Smaller image height */
+  object-fit: cover;
+}
+
+/* === CONTENT === */
+.service-content {
+  padding: 20px;
+  text-align: left;
+  flex-grow: 1; /* Fills remaining space neatly */
+}
+
+.service-content h2 {
+  color: #1e3a8a;
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+
+.service-content p {
+  color: #555;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  max-height: 60px; /* Only first few lines visible */
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: max-height 0.5s ease;
+}
+
+.service-card:hover .service-content p {
+  max-height: 500px; /* Expands when hovered */
+}
+
+/* === RESPONSIVE ADJUSTMENTS === */
+@media (max-width: 768px) {
+  .services {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 20px;
+  }
+
+  .service-card {
+    width: 90%;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border-radius: 10px;
+    height: auto; /* Let cards adjust naturally */
+    padding: 15px;
+  }
+
+  .service-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+  }
+
+  .service-card h2 {
+    font-size: 1.2rem;
+    margin: 10px 0;
+  }
+
+  .service-card p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+}
+
+.testimonials {
+  text-align: center;
+  padding: 80px 20px;
+  background: #f8fbff;
+}
+
+.testimonials h1 {
+  font-size: 2.2rem;
+  color: #004080;
+  margin-bottom: 50px;
+  letter-spacing: 1px;
+}
+
+.testimonial-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.testimonial-card {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  width: 300px;
+  padding: 25px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 123, 255, 0.2);
+}
+
+.testimonial-card img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.testimonial-card h3 {
+  font-size: 1.1rem;
+  color: #002b5b;
+  margin-bottom: 5px;
+}
+
+.testimonial-card .role {
+  color: #007bff;
+  font-size: 0.9rem;
+  margin-bottom: 15px;
+}
+
+.testimonial-card .message {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #002b5b;
+  border-radius: 10px;
+}
+
+footer p {
+  text-align: center;
+  color: var(--bg);
+}
